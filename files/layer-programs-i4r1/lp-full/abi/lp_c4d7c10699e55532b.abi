@@ -1,0 +1,20 @@
+dope_abi 2
+form K
+kernel lp_c4d7c10699e55532b
+kernel_id 0xa14937ca
+expansion single
+elf_hash 0xd2324583a03b459d 0x96befbf5a53c578d
+arg 0 ptr r0 r 128
+arg 1 ptr r1 w 128
+arg 2 ptr r2 r 128
+arg 3 ptr r3 rw 128
+arg 4 ptr r4 r 128
+arg 5 ptr r5 w 128
+arg 6 ptr r6 r 16384
+arg 7 ptr r7 r 268435456
+arg 8 ptr r8 r 8388608
+arg 9 ptr r9 w 2560
+arg 10 ptr r10 r 2097152
+arg 11 ptr r11 r 65536
+arg 12 ptr r12 rw 512
+arg 13 ptr r13 w 256

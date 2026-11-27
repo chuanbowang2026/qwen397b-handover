@@ -1,0 +1,5 @@
+dope_layer 1
+program lp_c1f39a943153c174d
+csr 1 1
+call 0x8a18b22f35185ddb 0x30c336fad252221b grid 1 1 1 args p0 p1 p2 p3 1280 1280
+call 0xd8b55a9206bf056c 0xc3683a47945ab4bb grid 1 1 1 args p0 p4 p5 8 256 4096 4096 4096 256 1 0 1
